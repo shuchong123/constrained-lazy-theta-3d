@@ -10,7 +10,7 @@ The study addresses three-dimensional route planning for fixed-wing aircraft ove
 
 ## Reproduction scope
 
-The planned public demo uses a synthetic voxel map and a standalone planning entry point. See [reproduction notes](REPRODUCIBILITY.md) for inputs and validation targets. This candidate currently contains documentation. The source snapshot and reported results still need to be matched before a runnable release.
+Run `python run_demo.py` with Python 3.8 or newer. The standalone six-connected A* baseline uses a synthetic voxel map and checks a valid detour, a closed wall, and an occupied goal. See [reproduction notes](REPRODUCIBILITY.md) for the separate paper reproduction scope. The paper implementation has yet to be matched to the reported experiments.
 
 ## Citation
 
